@@ -45,7 +45,7 @@
 <div class="container">
   <div class="eyebrow">Legal</div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: January 2026 &nbsp;·&nbsp; Effective date: January 2026</p>
+  <p class="meta">Last updated: November 2026 &nbsp;·&nbsp; Effective date: November 2026</p>
 
   <div class="highlight">
     <p>🔒 The short version: Unmute does not record, store, or share your meeting audio. Audio is processed in real time in your browser and immediately discarded. We never hear your meetings.</p>
@@ -73,6 +73,17 @@
 
   <h3>2.6 Cookies</h3>
   <p>We use essential cookies to keep you logged in and remember your preferences. We may use analytics cookies (with your consent) to understand how people use the product. You can control cookie settings in your browser.</p>
+
+  <h3 id="google-calendar">2.7 Google Calendar (optional)</h3>
+  <p>If you choose to connect Google Calendar, Unmute asks Google for <strong>read-only</strong> access to your calendar events (the <code>calendar.events.readonly</code> permission) and for your Google account's email address. We use this only to show you your upcoming meetings (title, time, guest names and email addresses, and the invite's description) so you can prepare for them in Unmute. We cannot create, change or delete anything in your calendar.</p>
+  <ul>
+    <li><strong>What we store:</strong> an encrypted access token from Google so the connection keeps working, and the Google account email you connected. Your calendar events are fetched when you open Unmute and are not stored on our servers.</li>
+    <li><strong>When you prep a meeting:</strong> if you choose to prepare a meeting from your calendar, its details are copied into the prep form in your browser. When you build a brief, those details are sent to our AI provider (Anthropic) to generate it, as described in 2.3.</li>
+    <li><strong>Disconnecting:</strong> you can disconnect at any time in the app, which revokes our access with Google and deletes the stored token. You can also remove access at <a href="https://myaccount.google.com/permissions" target="_blank">myaccount.google.com/permissions</a>.</li>
+  </ul>
+  <div class="highlight">
+    <p>Unmute's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use Google user data for advertising, we do not sell it, we do not let humans read it except with your permission, for security purposes or where the law requires, and we do not use it to develop, improve or train generalised AI or machine-learning models.</p>
+  </div>
 
   <h2>3. How We Use Your Data</h2>
   <ul>
@@ -103,6 +114,7 @@
   <ul>
     <li><strong>Anthropic:</strong> Real-time transcript data to generate AI suggestions (no audio, no storage)</li>
     <li><strong>Stripe:</strong> Payment processing</li>
+    <li><strong>Google:</strong> Only if you connect Google Calendar, to read your upcoming meetings (see 2.7)</li>
     <li><strong>Vercel:</strong> Hosting and infrastructure</li>
     <li><strong>Analytics providers:</strong> Anonymised usage data only</li>
     <li><strong>Legal authorities:</strong> Where required by law</li>
@@ -112,6 +124,7 @@
   <ul>
     <li><strong>Meeting audio:</strong> Never stored — discarded in real time</li>
     <li><strong>Session transcripts:</strong> Browser memory only — discarded on session end</li>
+    <li><strong>Google Calendar connection:</strong> Encrypted token kept until you disconnect or close your account; calendar events are not stored on our servers</li>
     <li><strong>Account data:</strong> Retained while your account is active, deleted within 30 days of account closure on request</li>
     <li><strong>Billing records:</strong> Retained for 7 years for legal compliance</li>
   </ul>
