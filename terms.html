@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Consent, Google Tag Manager and first-touch tracking (keep first in <head>) -->
+<script src="/track.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Terms of Service — Unmute</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,6 +37,7 @@
 </style>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5S3BGBG2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <nav>
   <a href="https://meetunmute.com" class="logo">
@@ -155,6 +158,7 @@
     <a href="https://meetunmute.com">Home</a>
     <a href="/privacy.html">Privacy Policy</a>
     <a href="/terms.html">Terms of Service</a>
+    <a href="#" onclick="window.unmuteConsent && window.unmuteConsent.open(); return false;">Cookie settings</a>
     <a href="mailto:hello@meetunmute.com">Contact</a>
   </p>
   <p style="margin-top:12px">© 2026 Unmute. All rights reserved.</p>

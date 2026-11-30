@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Consent, Google Tag Manager and first-touch tracking (keep first in <head>) -->
+<script src="/track.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Unmute — Your AI Co-Pilot for Every Meeting</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -813,6 +815,7 @@
 </style>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5S3BGBG2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- NAV -->
 <nav>
@@ -1159,8 +1162,9 @@
     <div class="footer-col">
       <h4>Legal</h4>
       <ul>
-        <li><a href="#">Privacy Policy</a></li>
-        <li><a href="#">Terms of Service</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms of Service</a></li>
+        <li><a href="#" onclick="window.unmuteConsent && window.unmuteConsent.open(); return false;">Cookie settings</a></li>
         <li><a href="#">Security</a></li>
         <li><a href="#">Cookie Policy</a></li>
       </ul>

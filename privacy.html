@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Consent, Google Tag Manager and first-touch tracking (keep first in <head>) -->
+<script src="/track.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — Unmute</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,6 +35,7 @@
 </style>
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5S3BGBG2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <nav>
   <a href="https://meetunmute.com" class="logo">
@@ -45,10 +48,10 @@
 <div class="container">
   <div class="eyebrow">Legal</div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: January 2026 &nbsp;·&nbsp; Effective date: January 2026</p>
+  <p class="meta">Last updated: December 2026 &nbsp;·&nbsp; Effective date: December 2026</p>
 
   <div class="highlight">
-    <p>🔒 The short version: Unmute does not record, store, or share your meeting audio. Audio is processed in real time in your browser and immediately discarded. We never hear your meetings.</p>
+    <p>🔒 The short version: Unmute does not record or store your meeting audio. While you're live, audio is streamed securely to our transcription provider to turn it into text, and the transcript stays in your browser. We never listen to your meetings.</p>
   </div>
 
   <h2>1. Who We Are</h2>
@@ -60,7 +63,7 @@
   <p>When you create an account we collect your name, email address, job title, and professional profile information (expertise, meeting type preferences, language preference). This is stored securely and used to personalise your experience.</p>
 
   <h3>2.2 Meeting Audio</h3>
-  <p>Unmute accesses your device microphone to listen to meeting audio in real time. <strong>We do not record, store, transmit, or retain your meeting audio in any form.</strong> Audio is processed locally in your browser to generate a real-time transcript, which is then sent to our AI provider (Anthropic) to generate suggestions. The transcript is held in your browser's memory for the duration of your session only and is discarded when you end the session or close the app.</p>
+  <p>Unmute accesses your device microphone to listen to meeting audio in real time. <strong>We do not record or store your meeting audio.</strong> While a live session is running, audio is streamed securely to our speech-to-text provider, Deepgram, which returns a real-time transcript. Parts of that transcript are then sent to our AI provider (Anthropic) to generate suggestions. Deepgram processes the audio under its own terms and privacy policy, available at <a href="https://deepgram.com/privacy" target="_blank">deepgram.com/privacy</a>. The transcript is held in your browser's memory for the duration of your session only and is discarded when you end the session or close the app.</p>
 
   <h3>2.3 Transcript Data</h3>
   <p>Real-time transcripts are temporarily processed by Anthropic's Claude API to generate your suggestions, briefs, and summaries. Anthropic processes this data subject to their own privacy policy available at <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>. We do not store transcripts on our servers.</p>
@@ -72,7 +75,14 @@
   <p>Payment information is processed by Stripe. We do not store your credit card details. Stripe's privacy policy is available at <a href="https://stripe.com/privacy" target="_blank">stripe.com/privacy</a>.</p>
 
   <h3>2.6 Cookies</h3>
-  <p>We use essential cookies to keep you logged in and remember your preferences. We may use analytics cookies (with your consent) to understand how people use the product. You can control cookie settings in your browser.</p>
+  <p>We use these cookies and similar technologies on meetunmute.com and app.meetunmute.com:</p>
+  <ul>
+    <li><strong>Essential:</strong> keeping you signed in, and remembering your cookie choice (<code>um_consent</code>, 12 months).</li>
+    <li><strong>Where you came from:</strong> if you arrive from a link or ad, we note the campaign tags in the link and the referring site (<code>um_ft</code>, 90 days) and save them to your profile when you sign up, so we know which of our channels brought you. Only Unmute uses this.</li>
+    <li><strong>Analytics (Google Analytics 4, via Google Tag Manager):</strong> how people use the site and app, so we can improve them. For visitors in the UK this runs by default, as the law allows for analytics used only by us, with Google's advertising features switched off. Everyone else is asked first.</li>
+    <li><strong>Advertising (Meta pixel, and other ad platforms if we use them):</strong> measuring whether our ads work. These only run if you choose "Accept all".</li>
+  </ul>
+  <p>You can change your choice at any time with "Cookie settings" at the bottom of every page. "Essential only" switches off analytics as well as advertising.</p>
 
   <h2>3. How We Use Your Data</h2>
   <ul>
@@ -101,7 +111,8 @@
   <h2>6. Data Sharing</h2>
   <p>We do not sell your personal data. We share data only with:</p>
   <ul>
-    <li><strong>Anthropic:</strong> Real-time transcript data to generate AI suggestions (no audio, no storage)</li>
+    <li><strong>Deepgram:</strong> Meeting audio during a live session, to produce the transcript</li>
+    <li><strong>Anthropic:</strong> Transcript text, meeting details and any files you attach to a brief, to generate suggestions, briefs and summaries (no audio)</li>
     <li><strong>Stripe:</strong> Payment processing</li>
     <li><strong>Vercel:</strong> Hosting and infrastructure</li>
     <li><strong>Analytics providers:</strong> Anonymised usage data only</li>
@@ -110,7 +121,7 @@
 
   <h2>7. Data Retention</h2>
   <ul>
-    <li><strong>Meeting audio:</strong> Never stored — discarded in real time</li>
+    <li><strong>Meeting audio:</strong> Never stored by Unmute; streamed to Deepgram for transcription only while you're live</li>
     <li><strong>Session transcripts:</strong> Browser memory only — discarded on session end</li>
     <li><strong>Account data:</strong> Retained while your account is active, deleted within 30 days of account closure on request</li>
     <li><strong>Billing records:</strong> Retained for 7 years for legal compliance</li>
@@ -151,6 +162,7 @@
     <a href="https://meetunmute.com">Home</a>
     <a href="/privacy.html">Privacy Policy</a>
     <a href="/terms.html">Terms of Service</a>
+    <a href="#" onclick="window.unmuteConsent && window.unmuteConsent.open(); return false;">Cookie settings</a>
     <a href="mailto:hello@meetunmute.com">Contact</a>
   </p>
   <p style="margin-top:12px">© 2026 Unmute. All rights reserved.</p>
