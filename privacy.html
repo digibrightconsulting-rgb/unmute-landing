@@ -63,7 +63,7 @@
   <p>When you create an account we collect your name, email address, job title, and professional profile information (expertise, meeting type preferences, language preference). This is stored securely and used to personalise your experience.</p>
 
   <h3>2.2 Meeting Audio</h3>
-  <p>Unmute accesses your device microphone to listen to meeting audio in real time. <strong>We do not record or store your meeting audio.</strong> While a live session is running, audio is streamed securely to our speech-to-text provider, Deepgram, which returns a real-time transcript. Parts of that transcript are then sent to our AI provider (Anthropic) to generate suggestions. Deepgram processes the audio under its own terms and privacy policy, available at <a href="https://deepgram.com/privacy" target="_blank">deepgram.com/privacy</a>. The transcript is held in your browser's memory for the duration of your session only and is discarded when you end the session or close the app.</p>
+  <p>Unmute accesses your device microphone to listen to meeting audio in real time. <strong>We do not record or store your meeting audio.</strong> While a live session is running, audio is streamed securely to our speech-to-text provider, Deepgram, which returns a real-time transcript. Parts of that transcript are then sent to our AI provider (Anthropic) to generate suggestions. We have opted out of Deepgram's model-improvement programme, so Deepgram keeps the audio only as long as needed to transcribe it and does not use it to train its models. Deepgram processes the audio under its own terms and privacy policy, available at <a href="https://deepgram.com/privacy" target="_blank">deepgram.com/privacy</a>. The transcript is held in your browser's memory for the duration of your session only and is discarded when you end the session or close the app.</p>
 
   <h3>2.3 Transcript Data</h3>
   <p>Real-time transcripts are temporarily processed by Anthropic's Claude API to generate your suggestions, briefs, and summaries. Anthropic processes this data subject to their own privacy policy available at <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>. We do not store transcripts on our servers.</p>
@@ -111,7 +111,7 @@
   <h2>6. Data Sharing</h2>
   <p>We do not sell your personal data. We share data only with:</p>
   <ul>
-    <li><strong>Deepgram:</strong> Meeting audio during a live session, to produce the transcript</li>
+    <li><strong>Deepgram:</strong> Meeting audio during a live session, to produce the transcript (not kept after processing, not used for training)</li>
     <li><strong>Anthropic:</strong> Transcript text, meeting details and any files you attach to a brief, to generate suggestions, briefs and summaries (no audio)</li>
     <li><strong>Stripe:</strong> Payment processing</li>
     <li><strong>Vercel:</strong> Hosting and infrastructure</li>
